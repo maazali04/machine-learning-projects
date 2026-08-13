@@ -54,32 +54,46 @@ House-Prices-Prediction/
 ---
 
 ## 🚀 Quickstart Guide
-1. Clone the Repository
-```bash
-git clone [https://github.com/maazali04/House-Prices-Prediction.git](https://github.com/maazali04/House-Prices-Prediction.git)
-cd House-Prices-Prediction
-```
-2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-3. Load the Trained Model in Python
-```python
-import joblib
 
-# Load the saved ElasticNet model artifact
-model = joblib.load('model/house-prices-prediction.joblib')
+### 1. Model Artifact
+* **Hugging Face Model:** [maazali04-hf/house-prices-predictor](https://huggingface.co/maazali04-hf/house-prices-predictor)
 
-# Ready to make predictions on preprocessed tabular data
-# predictions = model.predict(X_test)
-```
+### 2. Clone the Repository
+  ```bash
+  git clone [https://github.com/maazali04/House-Prices-Prediction.git](https://github.com/maazali04/House-Prices-Prediction.git)
+  cd House-Prices-Prediction
+  ```
+  
+  Clone the Repository
+  ```bash
+  git clone [https://github.com/maazali04/House-Prices-Prediction.git](https://github.com/maazali04/House-Prices-Prediction.git)
+  cd House-Prices-Prediction
+  ```
+
+  Install Dependencies
+  ```bash
+  pip install -r requirements.txt
+  ```
+
+  Load the Trained Model in Python
+  ```python
+  import joblib
+  
+  # Load the saved ElasticNet model artifact
+  model = joblib.load('model/house-prices-prediction.joblib')
+  
+  # Ready to make predictions on preprocessed tabular data
+  predictions = model.predict(X_test)
+  ```
+
+
 
 ---
 ## 👤 Author
 
-| 👤 Author | 🐙 GitHub | 🌐 Kaggle |
-| :--- | :--- | :--- |
-| **Maaz Ali** | [@maazali04](https://github.com/maazali04) | [maazali04](https://www.kaggle.com/maazali04) |
+| 👤 Author | 🐙 GitHub | 🌐 Kaggle | 🤗 Hugging Face |
+| :--- | :--- | :--- | :--- |
+| **Maaz Ali** | [@maazali04](https://github.com/maazali04) | [maazali04](https://www.kaggle.com/maazali04) | [maazali04-hf](https://huggingface.co/maazali04-hf) |
 
 ---
 
